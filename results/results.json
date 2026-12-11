@@ -1,0 +1,14 @@
+{
+  "tau_ref": 0.3,
+  "acc_calm": 0.8117,
+  "lat_calm": 0.7032,
+  "err_calm": 0.1167,
+  "acc_moderate": 0.7609,
+  "lat_moderate": 0.7218,
+  "err_moderate": 0.1088,
+  "acc_busy": 0.6333,
+  "lat_busy": 0.7684,
+  "err_busy": 0.0919,
+  "renders_busy": 1.3575,
+  "steps_per_scene": 12000
+}
